@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-04",
- "asof": "2026-11-04",
+ "updated": "2026-11-30",
+ "asof": "2026-11-30",
  "regime": "ON",
- "stance": "regime flipped ON \u2014 portfolio forms at next month-end",
+ "stance": "20 stocks held",
  "lowvol_names": 20,
- "entries": 5,
+ "entries": 6,
  "nifty_start": 271.69,
- "nifty_now": 272.81
+ "nifty_now": 296.04
 }
